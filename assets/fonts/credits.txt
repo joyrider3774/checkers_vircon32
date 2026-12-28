@@ -1,0 +1,2 @@
+src/fonts/Roboto_Regular_20 (.png and .h), the font of the rules text, is Roboto Regular by Google (https://fonts.google.com/specimen/Roboto), licensed under the Apache License 2.0, see LICENSE.Roboto.font.txt.
+It comes from the Retrotime Vircon32 port, made with ttftovircon32 (https://github.com/joyrider3774/ttftovircon32).

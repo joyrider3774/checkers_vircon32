@@ -1,0 +1,2 @@
+The sounds come from Kenney assets all in one - https://kenney.itch.io/kenney-game-assets
+They are the Playdate version's sounds (assets/.original/sounds), converted to 44100 Hz 16 bit stereo for wav2vircon.

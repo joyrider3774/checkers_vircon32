@@ -1,0 +1,6 @@
+The graphics are made by me, Willems Davy aka joyrider3774, using Gimp, for the GP2X and Playdate versions of Checkers.
+The board and pieces are the GP2X version's, the rest the Playdate version's colour graphics (assets/.original), scaled 1.5 times by tools/make_assets.py.
+The 3D board and tokens (assets/.original/carra) are made by Carra, the creator of Vircon32; drawn as they are.
+The "board: classic" and "board: 3d" option pictures are rendered in French Script MT (the font of the other option pictures) in the same colours.
+credits.png (the credits screen) is the Playdate version's, redrawn: its text rendered again in French Script MT with the line for Carra's 3D board added and the date changed to Dec. 2026, on the title screen's wood.
+The title menu buttons (menuplay, menuoptions, menurules, menucredits) and the rules headings are rendered in French Script MT with a drop shadow, like the Playdate version's menu texts, so the menu can have a fourth entry; rulesbackground is the title screen's wood without its bottom line.

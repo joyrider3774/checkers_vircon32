@@ -1,0 +1,3 @@
+checkers.wav: "Checkers Rag", made by Harry J. Lincoln (1913), sequenced by John Cowles (29/04/96).
+The mid file can be found at https://web.archive.org/web/20070124193733/http://primeshop.com/midlist3.htm
+It is the Playdate version's music (assets/.original/music), converted to 44100 Hz 16 bit stereo for wav2vircon.
