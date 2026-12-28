@@ -54,3 +54,6 @@ dkms.conf
 /obj
 /.vscode
 
+
+# media tooling (kept out of the repo)
+/mediatools
